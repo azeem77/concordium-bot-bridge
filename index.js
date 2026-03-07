@@ -31,7 +31,7 @@ bot.onText(/\/start(?: (.+))?/, (msg, match) => {
     // This will print to your Render server logs for tracking your ad clicks
     console.log(`[NEW JOIN] Source: ${adSource} | User ID: ${msg.from.id} | Username: ${msg.from.username}`);
 
-    const welcomeMessage = `Welcome to Concordium India! 🇮🇳\n\nJoin our official community below to participate in our active USDT giveaways and connect with the team.`;
+    const welcomeMessage = `Welcome to Concordium India! 🇮🇳\n\nJoin our official community below to participate in our Giveaways, Events and much more.`;
 
     const options = {
         reply_markup: {
